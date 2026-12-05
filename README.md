@@ -11,7 +11,7 @@
 <p>
   <img src="https://komarev.com/ghpvc/?username=mayurZope06&label=Profile+Views&color=00d4ff&style=flat-square"/>
   &nbsp;
-  <img src="https://img.shields.io/badge/GPA-9.80%2F10-00d4ff?style=flat-square&labelColor=0d1117"/>
+  <img src="https://img.shields.io/badge/CGPA-9.80%2F10-00d4ff?style=flat-square&labelColor=0d1117"/>
   &nbsp;
   <img src="https://img.shields.io/badge/Status-Open%20to%20Work-00ff88?style=flat-square&labelColor=0d1117"/>
   &nbsp;
