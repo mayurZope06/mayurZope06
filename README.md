@@ -1,3 +1,25 @@
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00d4ff,100:7c3aed&height=200&section=header&text=Mayur%20Zope&fontSize=62&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Full%20Stack%20Developer&descAlignY=56&descSize=17&animation=twinkling"/>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=00D4FF&center=true&vCenter=true&width=700&height=48&lines=Building+AI-Powered+Applications+%F0%9F%A4%96;MERN+Stack+%7C+DSA+%F0%9F%9A%80;7%2B+Projects+Built+%E2%80%A2+2+Internships+Completed+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=mayurZope06&label=Profile+Views&color=00d4ff&style=flat-square"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/GPA-9.80%2F10-00d4ff?style=flat-square&labelColor=0d1117"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-00ff88?style=flat-square&labelColor=0d1117"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Location-Pune%2C%20India-7c3aed?style=flat-square&labelColor=0d1117"/>
+</p>
+
+</div>
+
 ## 🚀 About Me
 - 🎓 Pursuing **B.E. in Computer Engineering**.
 - 🌱 Learning **DSA in C++**, **Full Stack Web Development** (MERN).
@@ -63,7 +85,8 @@
   </a>
 </p>
 
-⭐️ **Thanks for visiting! Let’s connect and build together.**
+<!--⭐️ --> 
+**Thanks for visiting! Let’s connect and build together.** 
 
 <!--
 **mayurZope06/mayurZope06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -79,3 +102,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:00d4ff,100:0d1117&height=130&section=footer&animation=twinkling"/>
+
+**⭐ If you find my work interesting, consider starring my repos!**
+
+</div>
